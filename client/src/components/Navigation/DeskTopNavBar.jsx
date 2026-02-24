@@ -24,12 +24,7 @@ const NavBar = ({ notifications = {}, showNav }) => {
       >
         <nav className="flex justify-between bg-[#faebd7] items-center px-6 py-3 mx-auto shadow-lg">
           <h2 className="flex items-center gap-1 text-3xl italic font-semibold">
-            <img
-              src={logo}
-              alt="logo image"
-              className="w-12 h-12 pt-1 object-fill rounded-full"
-            />
-            <span className="font-[serif] pt-1.5 duration-300">ONG AAS</span>
+            Media App
           </h2>
 
           <ul className="flex gap-10 lg:gap-17">

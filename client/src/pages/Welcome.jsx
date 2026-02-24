@@ -7,7 +7,7 @@ export default function Welcome() {
     <div className="min-h-screen bg-gradient-to-b from-yellow-50 to-slate-300">
       <header className="max-w-6xl mx-auto px-5 pt-10 pb-6">
         <h1 className="text-3xl md:text-4xl font-bold tracking-tight">
-          Welcome to <span className="text-blue-600">ONG AAS</span>
+          Welcome to <span className="text-blue-600">Media App</span>
         </h1>
         <p className="mt-3 text-slate-600 max-w-2xl">
           Many drivers here are left alone after accidents—insurance feels like

@@ -21,12 +21,7 @@ const Title = () => {
   return (
     <div className="flex justify-between items-center lg:hidden bg-white/75 text-3xl font-medium pb-4 pt-2 border-b border-gray-300 ">
       <div className="flex items-center gap-1 px-3">
-        <img
-          src={logo}
-          alt="logo image"
-          className="w-14 h-9 pt-1 object-cover"
-        />
-        <p>ONG AAS</p>
+        <p>Media App</p>
       </div>
       <button className="pr-3" onClick={handleLogoutClick}>
         <MdLogout className="w-8.5 h-8.5" />
