@@ -1,0 +1,75 @@
+### Login
+POST http://localhost:4000/api/user/login
+Content-Type: application/json
+
+{
+  "email":"user1@gmail.com",
+  "password":"user1234"
+}
+
+
+### Login
+POST http://localhost:4000/api/user/login
+Content-Type: application/json
+
+{
+  "email":"user2@gmail.com",
+  "password":"user1234"
+}
+
+
+### admin Login
+POST http://localhost:4000/api/admin/login
+Content-Type: application/json
+
+{
+  "adminName":"medbou",
+  "password":"medbou123"
+}
+
+
+### update comment
+GET http://localhost:4000/api/post/list
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OGU1M2E3YjU1M2UyM2E1NjEzMjkxNyIsInJvbGUiOiJ1c2VyIiwibmFtZSI6InVzZXIxIiwiaWF0IjoxNzU0MjMzODUxLCJleHAiOjE3NTQ4Mzg2NTF9.YUwzg_k33MM16w9U_7nw_WCOm3OX9nCvqw_G3xh-1Do
+Content-Type: application/json
+
+{
+  "content":"post 1 by user 1 updated updated"
+}
+
+### update post 
+PUT http://localhost:4000/api/post/update/68a075b09e8482cc2bda4378
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OWUxMTQxNGUyNGEzZTFhZjBlZjFiNiIsImlhdCI6MTc1NTM1NjQ5MiwiZXhwIjoxNzU1OTYxMjkyfQ.PQ_U7B_Ewsy4gnmnpsktHTGa_pFZrAzUumRB1s1tXg0
+Content-Type: multipart/form-data
+
+{
+  "title":"updated title now",
+  "content":"updated content now"
+}
+
+
+### reply to comment
+POST http://localhost:4000/api/comment/reply
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OWUxMTQxNGUyNGEzZTFhZjBlZjFiNiIsImlhdCI6MTc1NTQ2OTkzNywiZXhwIjoxNzU2MDc0NzM3fQ.D7L9iqUwRcmvYPWPPvrfnggY7UI1LFl08APCYa1iZr4
+
+{
+  "commentId":"68a21240483ade70e2e235d0",
+  "content":"this is a reply to a reply"
+}
+
+
+### update comment
+PUT http://localhost:4000/api/post/update/688f965bfa9deb43f7f0b605
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OGU1M2E3YjU1M2UyM2E1NjEzMjkxNyIsInJvbGUiOiJ1c2VyIiwibmFtZSI6InVzZXIxIiwiaWF0IjoxNzU0MjQxODE3LCJleHAiOjE3NTQ4NDY2MTd9.MEmyhtHE8vq_X2NvadCFt-lh1FuzT2L_I2t73DA9MX4
+Content-Type: application/json
+
+{
+  "content":"Updated post with images to no images last time"
+}
+
+### get replies by comment
+GET http://localhost:4000/api/comment/replies/68a0b30d337350dbb2b915f4
+
+### Delete comment
+DELETE http://localhost:4000/api/comment/delete/68a48fad864fa0b7b28336f0
+Authorization: Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4OWUxMTQxNGUyNGEzZTFhZjBlZjFiNiIsImlhdCI6MTc1NTYxNjE4NywiZXhwIjoxNzU2MjIwOTg3fQ._sy5WOc_gwpriiK9MWEHAlzq1I343hVMewZ3bbuINe0
